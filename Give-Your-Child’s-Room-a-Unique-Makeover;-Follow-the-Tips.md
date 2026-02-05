@@ -24,9 +24,9 @@ Pastel colors are best for small children to develop a calm and relaxed atmosphe
 
 There are some popular color theories you may find interesting:
 
-• Yellow helps to stimulate the appetite for food
-• Blue, green, and violet promotes peach and harmony
-• Orange, pink, and red help to encourage gross motor skills
+_Yellow helps to stimulate the appetite for food_
+_Blue, green, and violet promotes peach and harmony_
+_Orange, pink, and red help to encourage gross motor skills_
 
 Ideally, green is considered the best shade for your child as it supports concentration and encourages creativity. However, if you are decorating your teen’s room, you'd better leave the color to him or her.
 
