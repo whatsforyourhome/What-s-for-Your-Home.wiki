@@ -2,7 +2,7 @@
 
 ![alt](https://i.postimg.cc/XNHqWDN8/What-s-for-Your-Home-7.jpg)
 
-There’s a quiet confidence in a well-designed minimalist home. It doesn’t beg for attention. It doesn’t rely on excess. Instead, it speaks softly—and yet, it lingers. [Modern Minimalist Home Decor](https://whatsforyourhome.com/) is not about emptiness or austerity. It’s about clarity, intention, and creating spaces that feel calm without feeling cold.
+There’s a quiet confidence in a well-designed minimalist home. It doesn’t beg for attention. It doesn’t rely on excess. Instead, it speaks softly—and yet, it lingers. [**Modern Minimalist Home Decor**](https://whatsforyourhome.com/) is not about emptiness or austerity. It’s about clarity, intention, and creating spaces that feel calm without feeling cold.
 
 In a world filled with noise—visual and otherwise—minimalist interiors offer something rare: relief. They invite you to slow down, breathe deeper, and live more deliberately. And when done right, they’re anything but boring.
 
