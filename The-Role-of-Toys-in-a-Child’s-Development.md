@@ -26,9 +26,11 @@ The more your child interacts, the better they develop their language skills. A 
 **Skill Development**
 
 Children generally avoid straight lines. Every stage brings a different level of curiosity, control, emotional maturity, and reasoning. The age-appropriate toys offer help in transition development. Also, every stage is paired with toys and teaches a level of learning.
+
 From the ages of 1 and 2 years, they develop sensory experiences and gross motor skills. At this stage, you can give your child a shape sorter cube, build-up beakers, rattle toys, and wooden activity toys. These toys develop grasping, stacking, shaking, and sorting – which adds to their fine and gross motor skill.
 
 In addition, at the cognitive level, children develop an understanding of causality at the emotional level, and they also become confident. Language skills are developed when parents point out the colors, sounds, and actions during play.
+
 Similarly, at the age of two to three, their hands become more controlled, and they can solve puzzles and find it interesting to try basic construction toys.
 
 **Bottom Line**
